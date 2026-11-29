@@ -1,0 +1,35 @@
+2026-11-29 14:20:43.025 Uvicorn server started on 127.0.0.1:8501
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8501
+
+2026-11-29 14:22:13.803 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-11-29 14:22:13.888 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-11-29 14:22:17.046 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-11-29 14:22:17.117 Please replace `use_container_width` with `width`.
+
+`use_container_width` will be removed after 2025-12-31.
+
+For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2026-11-29 14:23:08.157 An update to the [server] config option section was detected. To have these changes be reflected, please restart streamlit.
+2026-11-29 16:42:39.640 127.0.0.1:58681 - "GET /_stcore/health HTTP/1.1" 200
+2026-11-29 16:42:39.644 127.0.0.1:58682 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-11-29 16:42:39.645 127.0.0.1:58682 - "GET /_stcore/health HTTP/1.1" 200
+2026-11-29 16:42:39.647 127.0.0.1:58681 - "GET /_stcore/host-config HTTP/1.1" 200
+2026-11-29 16:42:39.661 127.0.0.1:58687 - "WebSocket /_stcore/stream" [accepted]
+2026-11-29 16:42:39.661 connection open
+2026-11-29 16:42:39.726 127.0.0.1:58688 - "WebSocket /_stcore/stream" [accepted]
+2026-11-29 16:42:39.726 connection open

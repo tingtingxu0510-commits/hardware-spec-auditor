@@ -1,0 +1,15 @@
+[
+  {
+    "type": "retrieval_drop",
+    "field": "voltage"
+  },
+  {
+    "type": "rerank_drop",
+    "field": "max_power"
+  },
+  {
+    "type": "hallucination",
+    "field": "max_power",
+    "value": 99
+  }
+]

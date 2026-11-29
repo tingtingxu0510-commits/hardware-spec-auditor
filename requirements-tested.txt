@@ -1,0 +1,18 @@
+# 本次实跑的直接依赖版本；基础安装可用requirements.txt
+fastapi==0.165.0
+uvicorn==0.55.0
+numpy==1.26.4
+faiss-cpu==1.16.0
+rank-bm25==0.2.2
+PyYAML==6.0.1
+pydantic==2.14.4
+python-multipart==0.0.34
+pypdf==6.21.4
+python-docx==1.2.0
+httpx==0.27.0
+streamlit==1.67.0
+pytest==9.2.0
+sentence-transformers==5.7.0
+torch==2.15.0
+transformers==5.24.1
+huggingface-hub==2.5.0

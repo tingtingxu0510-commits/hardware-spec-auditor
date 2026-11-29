@@ -1,0 +1,340 @@
+INFO:     Started server process [90528]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+{"time": 1795932755.233966, "stage": "document_processed", "doc_id": "a547fe9c9b75461eadcc3ed8f4bfd706", "product": "HX-100", "version": "1.0", "duration_ms": 2.382, "chunks": 8}
+INFO:     127.0.0.1:63585 - "POST /documents HTTP/1.1" 200 OK
+{"time": 1795932755.238253, "stage": "document_processed", "doc_id": "037f55b03d444caea126fff793c7c7e4", "product": "HX-100", "version": "2.0", "duration_ms": 1.635, "chunks": 8}
+INFO:     127.0.0.1:63587 - "POST /documents HTTP/1.1" 200 OK
+{"time": 1795932755.2412019, "stage": "document_processed", "doc_id": "736ca12eaea34ce8a095a6490aef82b9", "product": "HX-100", "version": "2.0", "duration_ms": 0.983, "chunks": 3}
+INFO:     127.0.0.1:63589 - "POST /documents HTTP/1.1" 200 OK
+{"time": 1795932755.2443871, "stage": "document_processed", "doc_id": "ed012cbd0f9c4b35b3cd5d4545f0a2a4", "product": "HX-100", "version": "3.0", "duration_ms": 1.445, "chunks": 9}
+INFO:     127.0.0.1:63591 - "POST /documents HTTP/1.1" 200 OK
+{"time": 1795932755.249016, "stage": "document_processed", "doc_id": "6cfbd8e0d4714de886b71f988bda6cee", "product": "HX-100", "version": "4.0", "duration_ms": 2.301, "chunks": 8}
+INFO:     127.0.0.1:63593 - "POST /documents HTTP/1.1" 200 OK
+{"time": 1795932755.252331, "stage": "document_processed", "doc_id": "7412eb5a9c9949459601ba671f279ba3", "product": "HX-100", "version": "5.0", "duration_ms": 1.866, "chunks": 7}
+INFO:     127.0.0.1:63595 - "POST /documents HTTP/1.1" 200 OK
+{"time": 1795932755.2556748, "stage": "document_processed", "doc_id": "c07d08f31d2f47c78b58d4c6b9249663", "product": "HX-100", "version": "6.0", "duration_ms": 1.902, "chunks": 9}
+INFO:     127.0.0.1:63597 - "POST /documents HTTP/1.1" 200 OK
+{"time": 1795932755.25932, "stage": "document_processed", "doc_id": "75ae48f173fa42d1b3eeb96a717e4af3", "product": "HX-100", "version": "7.0", "duration_ms": 1.763, "chunks": 8}
+INFO:     127.0.0.1:63599 - "POST /documents HTTP/1.1" 200 OK
+{"time": 1795932755.2631319, "stage": "document_processed", "doc_id": "2a0aba8fdcb84b1887ade048cf1036b2", "product": "HX-100", "version": "8.0", "duration_ms": 1.825, "chunks": 8}
+INFO:     127.0.0.1:63601 - "POST /documents HTTP/1.1" 200 OK
+{"time": 1795932755.2662451, "stage": "document_processed", "doc_id": "37638e448dca42d99203a8e8ea218191", "product": "HX-200", "version": "1.0", "duration_ms": 1.702, "chunks": 8}
+INFO:     127.0.0.1:63603 - "POST /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63605 - "POST /jobs HTTP/1.1" 202 Accepted
+{"time": 1795932755.290483, "stage": "retrieval", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "product_model", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 9.293}
+{"time": 1795932755.290775, "stage": "extraction", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.22525002714246511}
+{"time": 1795932755.2909608, "stage": "retrieval", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "voltage", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.133}
+{"time": 1795932755.291213, "stage": "extraction", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.22870799875818193}
+{"time": 1795932755.2913542, "stage": "retrieval", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "max_power", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.1}
+{"time": 1795932755.291539, "stage": "extraction", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.16675001825205982}
+{"time": 1795932755.291679, "stage": "retrieval", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "temperature", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.107}
+{"time": 1795932755.2919838, "stage": "extraction", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.2887079899664968}
+{"time": 1795932755.292085, "stage": "retrieval", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "protection", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.059}
+{"time": 1795932755.292268, "stage": "extraction", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.16841699834913015}
+{"time": 1795932755.2923698, "stage": "retrieval", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "interfaces", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.072}
+{"time": 1795932755.2926981, "stage": "extraction", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.311999989207834}
+{"time": 1795932755.2933261, "stage": "retrieval", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "safety_notes", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.456}
+{"time": 1795932755.2939641, "stage": "extraction", "trace_id": "f171dd7875fd4b1db583a3c806098239", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.562082976102829}
+{"time": 1795932755.295192, "stage": "audit_complete", "trace_id": "f171dd7875fd4b1db583a3c806098239", "anomalies": 0, "metrics": {"total_ms": 18.91179202357307, "index_ms": 5.263792001642287, "retrieval_ms": 10.22095896769315, "extraction_ms": 1.9519159977789968}}
+{"time": 1795932755.2977312, "stage": "retrieval", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "product_model", "mode": "offline", "candidate_count": 11, "hit_count": 1, "duration_ms": 0.126}
+{"time": 1795932755.297778, "stage": "extraction", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.01229200279340148}
+{"time": 1795932755.2979178, "stage": "retrieval", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "voltage", "mode": "offline", "candidate_count": 11, "hit_count": 1, "duration_ms": 0.102}
+{"time": 1795932755.2979462, "stage": "extraction", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.010916992323473096}
+{"time": 1795932755.298275, "stage": "retrieval", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "max_power", "mode": "offline", "candidate_count": 11, "hit_count": 2, "duration_ms": 0.296}
+{"time": 1795932755.298312, "stage": "extraction", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.02300000051036477}
+{"time": 1795932755.298584, "stage": "retrieval", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "temperature", "mode": "offline", "candidate_count": 11, "hit_count": 1, "duration_ms": 0.232}
+{"time": 1795932755.2986162, "stage": "extraction", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.009917013812810183}
+{"time": 1795932755.298711, "stage": "retrieval", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "protection", "mode": "offline", "candidate_count": 11, "hit_count": 1, "duration_ms": 0.062}
+{"time": 1795932755.298729, "stage": "extraction", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.005249981768429279}
+{"time": 1795932755.298829, "stage": "retrieval", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "interfaces", "mode": "offline", "candidate_count": 11, "hit_count": 2, "duration_ms": 0.076}
+{"time": 1795932755.298851, "stage": "extraction", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.010957999620586634}
+{"time": 1795932755.298951, "stage": "retrieval", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "safety_notes", "mode": "offline", "candidate_count": 11, "hit_count": 1, "duration_ms": 0.072}
+{"time": 1795932755.298975, "stage": "extraction", "trace_id": "6fc7a8bb3810449db90b70839872301a", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.0048330111894756556}
+{"time": 1795932755.299979, "stage": "audit_complete", "trace_id": "6fc7a8bb3810449db90b70839872301a", "anomalies": 0, "metrics": {"total_ms": 2.9792910208925605, "index_ms": 0.8062920242082328, "retrieval_ms": 0.9663749951869249, "extraction_ms": 0.0771670020185411}}
+{"time": 1795932755.301872, "stage": "retrieval", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "product_model", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.107}
+{"time": 1795932755.301913, "stage": "extraction", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.011041003745049238}
+{"time": 1795932755.302041, "stage": "retrieval", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "voltage", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.093}
+{"time": 1795932755.302069, "stage": "extraction", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.010500021744519472}
+{"time": 1795932755.302187, "stage": "retrieval", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "max_power", "mode": "offline", "candidate_count": 9, "hit_count": 2, "duration_ms": 0.087}
+{"time": 1795932755.30221, "stage": "extraction", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "max_power", "status": "review", "engine": "rules", "duration_ms": 0.010584015399217606}
+{"time": 1795932755.302349, "stage": "retrieval", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "temperature", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.099}
+{"time": 1795932755.302371, "stage": "extraction", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.008709001122042537}
+{"time": 1795932755.3024518, "stage": "retrieval", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "protection", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.053}
+{"time": 1795932755.302469, "stage": "extraction", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.0051670067477971315}
+{"time": 1795932755.30256, "stage": "retrieval", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "interfaces", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.07}
+{"time": 1795932755.302579, "stage": "extraction", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.00866700429469347}
+{"time": 1795932755.302739, "stage": "retrieval", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "safety_notes", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.135}
+{"time": 1795932755.302757, "stage": "extraction", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.004749977961182594}
+{"time": 1795932755.302803, "stage": "alert", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "field": "max_power", "code": "contradiction", "root_cause": "source_document"}
+{"time": 1795932755.3038661, "stage": "audit_complete", "trace_id": "77e25c469d5840cebf220b7fb8ef7dc5", "anomalies": 1, "metrics": {"total_ms": 2.115249983035028, "index_ms": 0.6726660067215562, "retrieval_ms": 0.6445000472012907, "extraction_ms": 0.05941803101450205}}
+{"time": 1795932755.307047, "stage": "retrieval", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "product_model", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.136}
+{"time": 1795932755.3070998, "stage": "extraction", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.011916999937966466}
+{"time": 1795932755.3072262, "stage": "retrieval", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "voltage", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.091}
+{"time": 1795932755.3072472, "stage": "extraction", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "voltage", "status": "review", "engine": "rules", "duration_ms": 0.007209018804132938}
+{"time": 1795932755.3073568, "stage": "retrieval", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "max_power", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.082}
+{"time": 1795932755.3073778, "stage": "extraction", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.00825000461190939}
+{"time": 1795932755.307498, "stage": "retrieval", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "temperature", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.094}
+{"time": 1795932755.307515, "stage": "extraction", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "temperature", "status": "review", "engine": "rules", "duration_ms": 0.006167014362290502}
+{"time": 1795932755.307591, "stage": "retrieval", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "protection", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.051}
+{"time": 1795932755.3076081, "stage": "extraction", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.005124980816617608}
+{"time": 1795932755.3076942, "stage": "retrieval", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "interfaces", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.066}
+{"time": 1795932755.3077152, "stage": "extraction", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.00866700429469347}
+{"time": 1795932755.3078039, "stage": "retrieval", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "safety_notes", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.065}
+{"time": 1795932755.307818, "stage": "extraction", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.004291010554879904}
+{"time": 1795932755.307866, "stage": "alert", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "voltage", "code": "unit_error", "root_cause": "source_document"}
+{"time": 1795932755.3078752, "stage": "alert", "trace_id": "603008e7f04449e48a9cf9f784719d07", "field": "temperature", "code": "out_of_bounds", "root_cause": "source_document"}
+{"time": 1795932755.311243, "stage": "audit_complete", "trace_id": "603008e7f04449e48a9cf9f784719d07", "anomalies": 2, "metrics": {"total_ms": 3.170458017848432, "index_ms": 0.989624997600913, "retrieval_ms": 0.5855409835930914, "extraction_ms": 0.05162603338249028}}
+{"time": 1795932755.313955, "stage": "retrieval", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "product_model", "mode": "offline", "candidate_count": 7, "hit_count": 1, "duration_ms": 0.108}
+{"time": 1795932755.314002, "stage": "extraction", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.011415977496653795}
+{"time": 1795932755.31412, "stage": "retrieval", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "voltage", "mode": "offline", "candidate_count": 7, "hit_count": 1, "duration_ms": 0.087}
+{"time": 1795932755.314144, "stage": "extraction", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.009499985026195645}
+{"time": 1795932755.3142521, "stage": "retrieval", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "max_power", "mode": "offline", "candidate_count": 7, "hit_count": 1, "duration_ms": 0.082}
+{"time": 1795932755.314278, "stage": "extraction", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.006291986210271716}
+{"time": 1795932755.314393, "stage": "retrieval", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "temperature", "mode": "offline", "candidate_count": 7, "hit_count": 1, "duration_ms": 0.091}
+{"time": 1795932755.314414, "stage": "extraction", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.009167008101940155}
+{"time": 1795932755.3144882, "stage": "retrieval", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "protection", "mode": "offline", "candidate_count": 7, "hit_count": 0, "duration_ms": 0.049}
+{"time": 1795932755.3144991, "stage": "extraction", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "protection", "status": "review", "engine": "rules", "duration_ms": 0.0008749775588512421}
+{"time": 1795932755.3146071, "stage": "retrieval", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "interfaces", "mode": "offline", "candidate_count": 7, "hit_count": 1, "duration_ms": 0.086}
+{"time": 1795932755.314626, "stage": "extraction", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.008499977411702275}
+{"time": 1795932755.314711, "stage": "retrieval", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "safety_notes", "mode": "offline", "candidate_count": 7, "hit_count": 1, "duration_ms": 0.062}
+{"time": 1795932755.3147259, "stage": "extraction", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "safety_notes", "status": "review", "engine": "rules", "duration_ms": 0.004375004209578037}
+{"time": 1795932755.314772, "stage": "alert", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "protection", "code": "missing_parameter", "root_cause": "insufficient_evidence"}
+{"time": 1795932755.314781, "stage": "alert", "trace_id": "333f1b2b901a484889327c4605c41d47", "field": "safety_notes", "code": "missing_parameter", "root_cause": "insufficient_evidence"}
+{"time": 1795932755.3156931, "stage": "audit_complete", "trace_id": "333f1b2b901a484889327c4605c41d47", "anomalies": 2, "metrics": {"total_ms": 2.616334008052945, "index_ms": 0.8849170117173344, "retrieval_ms": 0.5654580018017441, "extraction_ms": 0.050124916015192866}}
+{"time": 1795932755.319221, "stage": "retrieval", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "product_model", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.118}
+{"time": 1795932755.319274, "stage": "extraction", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.01291598891839385}
+{"time": 1795932755.3193998, "stage": "retrieval", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "voltage", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.093}
+{"time": 1795932755.319422, "stage": "extraction", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "voltage", "status": "review", "engine": "rules", "duration_ms": 0.008124974556267262}
+{"time": 1795932755.31954, "stage": "retrieval", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "max_power", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.088}
+{"time": 1795932755.319558, "stage": "extraction", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.006999995093792677}
+{"time": 1795932755.319686, "stage": "retrieval", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "temperature", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.102}
+{"time": 1795932755.3197088, "stage": "extraction", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.010458985343575478}
+{"time": 1795932755.319794, "stage": "retrieval", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "protection", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.053}
+{"time": 1795932755.3198102, "stage": "extraction", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.0048340007197111845}
+{"time": 1795932755.3198998, "stage": "retrieval", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "interfaces", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.069}
+{"time": 1795932755.31992, "stage": "extraction", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.009125011274591088}
+{"time": 1795932755.320012, "stage": "retrieval", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "safety_notes", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.067}
+{"time": 1795932755.3200278, "stage": "extraction", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.004583009285852313}
+{"time": 1795932755.320081, "stage": "alert", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "field": "voltage", "code": "out_of_bounds", "root_cause": "source_document"}
+{"time": 1795932755.3221738, "stage": "audit_complete", "trace_id": "7527a8ab05c9478babd7d079e8d9d3b7", "anomalies": 1, "metrics": {"total_ms": 3.7911249964963645, "index_ms": 1.9149160070810467, "retrieval_ms": 0.5894989881198853, "extraction_ms": 0.05704196519218385}}
+{"time": 1795932755.3247302, "stage": "retrieval", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "product_model", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.184}
+{"time": 1795932755.32477, "stage": "extraction", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.009166978998109698}
+{"time": 1795932755.324884, "stage": "retrieval", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "voltage", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.085}
+{"time": 1795932755.324905, "stage": "extraction", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.008458999218419194}
+{"time": 1795932755.325014, "stage": "retrieval", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "max_power", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.082}
+{"time": 1795932755.325032, "stage": "extraction", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.006499991286545992}
+{"time": 1795932755.325152, "stage": "retrieval", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "temperature", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.095}
+{"time": 1795932755.325173, "stage": "extraction", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.009166018571704626}
+{"time": 1795932755.325332, "stage": "retrieval", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "protection", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.085}
+{"time": 1795932755.3253682, "stage": "extraction", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.008542003342881799}
+{"time": 1795932755.325479, "stage": "retrieval", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "interfaces", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.081}
+{"time": 1795932755.3255072, "stage": "extraction", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.011041993275284767}
+{"time": 1795932755.325614, "stage": "retrieval", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "safety_notes", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.071}
+{"time": 1795932755.325632, "stage": "extraction", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.005333014996722341}
+{"time": 1795932755.3278148, "stage": "audit_complete", "trace_id": "a5017e5454cc4c789cf41e42f7245b6d", "anomalies": 0, "metrics": {"total_ms": 2.5202079850714654, "index_ms": 0.8934590150602162, "retrieval_ms": 0.6833350053057075, "extraction_ms": 0.05820899968966842}}
+{"time": 1795932755.330924, "stage": "retrieval", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "product_model", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.121}
+{"time": 1795932755.330982, "stage": "extraction", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.012833013897761703}
+{"time": 1795932755.3311129, "stage": "retrieval", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "voltage", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.095}
+{"time": 1795932755.331143, "stage": "extraction", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.011625001206994057}
+{"time": 1795932755.331251, "stage": "retrieval", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "max_power", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.076}
+{"time": 1795932755.33127, "stage": "extraction", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.006124988431110978}
+{"time": 1795932755.331396, "stage": "retrieval", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "temperature", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.103}
+{"time": 1795932755.331419, "stage": "extraction", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.009542010957375169}
+{"time": 1795932755.331499, "stage": "retrieval", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "protection", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.052}
+{"time": 1795932755.331517, "stage": "extraction", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.005582987796515226}
+{"time": 1795932755.331607, "stage": "retrieval", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "interfaces", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.069}
+{"time": 1795932755.331627, "stage": "extraction", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.008790986612439156}
+{"time": 1795932755.331718, "stage": "retrieval", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "safety_notes", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.066}
+{"time": 1795932755.331739, "stage": "extraction", "trace_id": "60e60bd61e284941a019e74fb515a914", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.006166985258460045}
+{"time": 1795932755.3326101, "stage": "audit_complete", "trace_id": "60e60bd61e284941a019e74fb515a914", "anomalies": 0, "metrics": {"total_ms": 2.4690419959370047, "index_ms": 0.7056250178720802, "retrieval_ms": 0.5831680027768016, "extraction_ms": 0.06066597416065633}}
+{"time": 1795932755.33483, "stage": "retrieval", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "product_model", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.099}
+{"time": 1795932755.33487, "stage": "extraction", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.010292016668245196}
+{"time": 1795932755.334997, "stage": "retrieval", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "voltage", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.091}
+{"time": 1795932755.3350232, "stage": "extraction", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.0103750207927078}
+{"time": 1795932755.335136, "stage": "retrieval", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "max_power", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.084}
+{"time": 1795932755.335155, "stage": "extraction", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.00654099858365953}
+{"time": 1795932755.335277, "stage": "retrieval", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "temperature", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.097}
+{"time": 1795932755.335299, "stage": "extraction", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.008832983439788222}
+{"time": 1795932755.335377, "stage": "retrieval", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "protection", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.051}
+{"time": 1795932755.335395, "stage": "extraction", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.005790992872789502}
+{"time": 1795932755.3354828, "stage": "retrieval", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "interfaces", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.067}
+{"time": 1795932755.335503, "stage": "extraction", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.008916016668081284}
+{"time": 1795932755.335594, "stage": "retrieval", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "safety_notes", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.066}
+{"time": 1795932755.3356109, "stage": "extraction", "trace_id": "335b6074193a4f08921e5be324b7ad51", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.004750007065013051}
+{"time": 1795932755.3367271, "stage": "audit_complete", "trace_id": "335b6074193a4f08921e5be324b7ad51", "anomalies": 0, "metrics": {"total_ms": 2.0558749965857714, "index_ms": 0.7015000155661255, "retrieval_ms": 0.5557499825954437, "extraction_ms": 0.055498036090284586}}
+{"time": 1795932755.341548, "stage": "comparison", "product": "HX-100", "old": "1.0", "new": "2.0", "report_id": "103f70bd7c2e48918ca00be42cec1d56"}
+{"time": 1795932755.346585, "stage": "comparison", "product": "HX-100", "old": "1.0", "new": "7.0", "report_id": "b039b67ed3b845f1ba9176a2c9c43433"}
+{"time": 1795932755.350677, "stage": "comparison", "product": "HX-100", "old": "1.0", "new": "8.0", "report_id": "6566668cec0647f5aaf71f3324adc8bf"}
+{"time": 1795932755.351331, "stage": "batch_complete", "job_id": "44128d07974f4d13bcbad707537cefaa", "status": "completed"}
+INFO:     127.0.0.1:65096 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65098 - "GET /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65101 - "GET /jobs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65103 - "GET /jobs/44128d07974f4d13bcbad707537cefaa/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65106 - "GET /dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65115 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65117 - "GET /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65121 - "GET /jobs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65123 - "GET /jobs/44128d07974f4d13bcbad707537cefaa/report HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65127 - "GET /dashboard HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49832 - "POST /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49834 - "POST /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49836 - "POST /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49838 - "POST /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49840 - "POST /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49842 - "POST /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49844 - "POST /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49846 - "POST /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49848 - "POST /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49850 - "POST /documents HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49852 - "POST /jobs HTTP/1.1" 202 Accepted
+{"time": 1795933604.292979, "stage": "retrieval", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "product_model", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 4.832}
+{"time": 1795933604.293466, "stage": "extraction", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.05516599048860371}
+{"time": 1795933604.293699, "stage": "retrieval", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "voltage", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.16}
+{"time": 1795933604.293751, "stage": "extraction", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.02429200685583055}
+{"time": 1795933604.293907, "stage": "retrieval", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "max_power", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.108}
+{"time": 1795933604.293937, "stage": "extraction", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.00837500556372106}
+{"time": 1795933604.294074, "stage": "retrieval", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "temperature", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.106}
+{"time": 1795933604.294104, "stage": "extraction", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.01462499494664371}
+{"time": 1795933604.294189, "stage": "retrieval", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "protection", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.056}
+{"time": 1795933604.294208, "stage": "extraction", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.005542009603232145}
+{"time": 1795933604.29432, "stage": "retrieval", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "interfaces", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.088}
+{"time": 1795933604.2943559, "stage": "extraction", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.01562500256113708}
+{"time": 1795933604.294466, "stage": "retrieval", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "safety_notes", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.076}
+{"time": 1795933604.294487, "stage": "extraction", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.006458983989432454}
+{"time": 1795933604.295819, "stage": "audit_complete", "trace_id": "c2771106e2a14d52aa0eaedf568597b8", "anomalies": 0, "metrics": {"total_ms": 23.42308301012963, "index_ms": 15.38708302541636, "retrieval_ms": 5.4271669941954315, "extraction_ms": 0.1300839940086007}}
+{"time": 1795933604.298941, "stage": "retrieval", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "product_model", "mode": "offline", "candidate_count": 11, "hit_count": 1, "duration_ms": 0.111}
+{"time": 1795933604.298976, "stage": "extraction", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.009750016033649445}
+{"time": 1795933604.299291, "stage": "retrieval", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "voltage", "mode": "offline", "candidate_count": 11, "hit_count": 1, "duration_ms": 0.279}
+{"time": 1795933604.2993212, "stage": "extraction", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.010249990737065673}
+{"time": 1795933604.299446, "stage": "retrieval", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "max_power", "mode": "offline", "candidate_count": 11, "hit_count": 2, "duration_ms": 0.092}
+{"time": 1795933604.299466, "stage": "extraction", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.007791008101776242}
+{"time": 1795933604.2996008, "stage": "retrieval", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "temperature", "mode": "offline", "candidate_count": 11, "hit_count": 1, "duration_ms": 0.105}
+{"time": 1795933604.299623, "stage": "extraction", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.009249983122572303}
+{"time": 1795933604.299715, "stage": "retrieval", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "protection", "mode": "offline", "candidate_count": 11, "hit_count": 1, "duration_ms": 0.058}
+{"time": 1795933604.299764, "stage": "extraction", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.021332991309463978}
+{"time": 1795933604.2998762, "stage": "retrieval", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "interfaces", "mode": "offline", "candidate_count": 11, "hit_count": 2, "duration_ms": 0.084}
+{"time": 1795933604.2999291, "stage": "extraction", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.03899997682310641}
+{"time": 1795933604.3001049, "stage": "retrieval", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "safety_notes", "mode": "offline", "candidate_count": 11, "hit_count": 1, "duration_ms": 0.145}
+{"time": 1795933604.300125, "stage": "extraction", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.004791014362126589}
+{"time": 1795933604.301173, "stage": "audit_complete", "trace_id": "92b55a2c8afc49ed88af4ef21d5fd018", "anomalies": 0, "metrics": {"total_ms": 2.9329999815672636, "index_ms": 0.8910420001484454, "retrieval_ms": 0.8738759497646242, "extraction_ms": 0.10216498048976064}}
+{"time": 1795933604.304141, "stage": "retrieval", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "product_model", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.294}
+{"time": 1795933604.3041768, "stage": "extraction", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.009416020475327969}
+{"time": 1795933604.304302, "stage": "retrieval", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "voltage", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.093}
+{"time": 1795933604.304327, "stage": "extraction", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.010500021744519472}
+{"time": 1795933604.304447, "stage": "retrieval", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "max_power", "mode": "offline", "candidate_count": 9, "hit_count": 2, "duration_ms": 0.09}
+{"time": 1795933604.304471, "stage": "extraction", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "max_power", "status": "review", "engine": "rules", "duration_ms": 0.010832998668774962}
+{"time": 1795933604.3047712, "stage": "retrieval", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "temperature", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.103}
+{"time": 1795933604.304794, "stage": "extraction", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.009542010957375169}
+{"time": 1795933604.304883, "stage": "retrieval", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "protection", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.056}
+{"time": 1795933604.3049002, "stage": "extraction", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.005500012775883079}
+{"time": 1795933604.304998, "stage": "retrieval", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "interfaces", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.076}
+{"time": 1795933604.3050199, "stage": "extraction", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.00937501317821443}
+{"time": 1795933604.3051178, "stage": "retrieval", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "safety_notes", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.07}
+{"time": 1795933604.305134, "stage": "extraction", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.004542001988738775}
+{"time": 1795933604.3051782, "stage": "alert", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "field": "max_power", "code": "contradiction", "root_cause": "source_document"}
+{"time": 1795933604.305994, "stage": "audit_complete", "trace_id": "14fad02c931d46baaf552da3d30adc7a", "anomalies": 1, "metrics": {"total_ms": 2.8688750171568245, "index_ms": 0.9268330177292228, "retrieval_ms": 0.7807919464539737, "extraction_ms": 0.05970807978883386}}
+{"time": 1795933604.307997, "stage": "retrieval", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "product_model", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.081}
+{"time": 1795933604.308022, "stage": "extraction", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.00662502134218812}
+{"time": 1795933604.3081331, "stage": "retrieval", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "voltage", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.084}
+{"time": 1795933604.308151, "stage": "extraction", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "voltage", "status": "review", "engine": "rules", "duration_ms": 0.005082983989268541}
+{"time": 1795933604.30838, "stage": "retrieval", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "max_power", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.203}
+{"time": 1795933604.308405, "stage": "extraction", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.008708011591807008}
+{"time": 1795933604.3087301, "stage": "retrieval", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "temperature", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.297}
+{"time": 1795933604.3087502, "stage": "extraction", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "temperature", "status": "review", "engine": "rules", "duration_ms": 0.006166985258460045}
+{"time": 1795933604.30883, "stage": "retrieval", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "protection", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.053}
+{"time": 1795933604.3088472, "stage": "extraction", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.004791014362126589}
+{"time": 1795933604.308935, "stage": "retrieval", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "interfaces", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.067}
+{"time": 1795933604.308956, "stage": "extraction", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.007208000170066953}
+{"time": 1795933604.309054, "stage": "retrieval", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "safety_notes", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.066}
+{"time": 1795933604.3090692, "stage": "extraction", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.004041008651256561}
+{"time": 1795933604.309109, "stage": "alert", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "voltage", "code": "unit_error", "root_cause": "source_document"}
+{"time": 1795933604.309119, "stage": "alert", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "field": "temperature", "code": "out_of_bounds", "root_cause": "source_document"}
+{"time": 1795933604.309707, "stage": "audit_complete", "trace_id": "101d52d7ec0042df899bb3e53f75a108", "anomalies": 2, "metrics": {"total_ms": 2.2640829847659916, "index_ms": 0.5567919870372862, "retrieval_ms": 0.8505010337103158, "extraction_ms": 0.04262302536517382}}
+{"time": 1795933604.311528, "stage": "retrieval", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "product_model", "mode": "offline", "candidate_count": 7, "hit_count": 1, "duration_ms": 0.072}
+{"time": 1795933604.311551, "stage": "extraction", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.005667010555043817}
+{"time": 1795933604.311659, "stage": "retrieval", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "voltage", "mode": "offline", "candidate_count": 7, "hit_count": 1, "duration_ms": 0.083}
+{"time": 1795933604.31168, "stage": "extraction", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.007499998901039362}
+{"time": 1795933604.311784, "stage": "retrieval", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "max_power", "mode": "offline", "candidate_count": 7, "hit_count": 1, "duration_ms": 0.079}
+{"time": 1795933604.3118012, "stage": "extraction", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.005624984623864293}
+{"time": 1795933604.311917, "stage": "retrieval", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "temperature", "mode": "offline", "candidate_count": 7, "hit_count": 1, "duration_ms": 0.093}
+{"time": 1795933604.311936, "stage": "extraction", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.007166992872953415}
+{"time": 1795933604.31201, "stage": "retrieval", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "protection", "mode": "offline", "candidate_count": 7, "hit_count": 0, "duration_ms": 0.049}
+{"time": 1795933604.312023, "stage": "extraction", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "protection", "status": "review", "engine": "rules", "duration_ms": 0.0009579816833138466}
+{"time": 1795933604.312107, "stage": "retrieval", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "interfaces", "mode": "offline", "candidate_count": 7, "hit_count": 1, "duration_ms": 0.064}
+{"time": 1795933604.312125, "stage": "extraction", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.00695799826644361}
+{"time": 1795933604.312213, "stage": "retrieval", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "safety_notes", "mode": "offline", "candidate_count": 7, "hit_count": 1, "duration_ms": 0.065}
+{"time": 1795933604.3122292, "stage": "extraction", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "safety_notes", "status": "review", "engine": "rules", "duration_ms": 0.0040000013541430235}
+{"time": 1795933604.312268, "stage": "alert", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "protection", "code": "missing_parameter", "root_cause": "insufficient_evidence"}
+{"time": 1795933604.312282, "stage": "alert", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "field": "safety_notes", "code": "missing_parameter", "root_cause": "insufficient_evidence"}
+{"time": 1795933604.312851, "stage": "audit_complete", "trace_id": "63ec3cda33ea4bfd832dac073b115310", "anomalies": 2, "metrics": {"total_ms": 1.8749159935396165, "index_ms": 0.6513330154120922, "retrieval_ms": 0.5043339915573597, "extraction_ms": 0.03787496825680137}}
+{"time": 1795933604.314649, "stage": "retrieval", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "product_model", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.076}
+{"time": 1795933604.314671, "stage": "extraction", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.005500012775883079}
+{"time": 1795933604.314782, "stage": "retrieval", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "voltage", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.086}
+{"time": 1795933604.3148, "stage": "extraction", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "voltage", "status": "review", "engine": "rules", "duration_ms": 0.00562501372769475}
+{"time": 1795933604.314912, "stage": "retrieval", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "max_power", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.085}
+{"time": 1795933604.31493, "stage": "extraction", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.006417016265913844}
+{"time": 1795933604.3150542, "stage": "retrieval", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "temperature", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.098}
+{"time": 1795933604.315076, "stage": "extraction", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.00708398874849081}
+{"time": 1795933604.3151581, "stage": "retrieval", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "protection", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.054}
+{"time": 1795933604.3151731, "stage": "extraction", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.004458997864276171}
+{"time": 1795933604.315263, "stage": "retrieval", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "interfaces", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.069}
+{"time": 1795933604.3152819, "stage": "extraction", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.0072499969974160194}
+{"time": 1795933604.315375, "stage": "retrieval", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "safety_notes", "mode": "offline", "candidate_count": 9, "hit_count": 1, "duration_ms": 0.067}
+{"time": 1795933604.315389, "stage": "extraction", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.003958004526793957}
+{"time": 1795933604.315427, "stage": "alert", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "field": "voltage", "code": "out_of_bounds", "root_cause": "source_document"}
+{"time": 1795933604.316125, "stage": "audit_complete", "trace_id": "e0a5b8e32fd24ad7b282adb9bcdb9d96", "anomalies": 1, "metrics": {"total_ms": 1.9511670107021928, "index_ms": 0.6027919880580157, "retrieval_ms": 0.5330830172169954, "extraction_ms": 0.04029303090646863}}
+{"time": 1795933604.318899, "stage": "retrieval", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "product_model", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.286}
+{"time": 1795933604.31894, "stage": "extraction", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.009500014130026102}
+{"time": 1795933604.319065, "stage": "retrieval", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "voltage", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.09}
+{"time": 1795933604.319087, "stage": "extraction", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.00895900302566588}
+{"time": 1795933604.319196, "stage": "retrieval", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "max_power", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.083}
+{"time": 1795933604.319215, "stage": "extraction", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.006457994459196925}
+{"time": 1795933604.319338, "stage": "retrieval", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "temperature", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.097}
+{"time": 1795933604.319359, "stage": "extraction", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.009459006832912564}
+{"time": 1795933604.319436, "stage": "retrieval", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "protection", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.051}
+{"time": 1795933604.3194518, "stage": "extraction", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.005290989065542817}
+{"time": 1795933604.3195379, "stage": "retrieval", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "interfaces", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.066}
+{"time": 1795933604.319558, "stage": "extraction", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.009500014130026102}
+{"time": 1795933604.319648, "stage": "retrieval", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "safety_notes", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.065}
+{"time": 1795933604.3196642, "stage": "extraction", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.004750007065013051}
+{"time": 1795933604.320982, "stage": "audit_complete", "trace_id": "5cd2ed01902b43ddaf846c6aa2c9f7cf", "anomalies": 0, "metrics": {"total_ms": 2.988082997035235, "index_ms": 0.8357079932466149, "retrieval_ms": 0.7387080113403499, "extraction_ms": 0.05391702870838344}}
+{"time": 1795933604.322685, "stage": "retrieval", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "product_model", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.084}
+{"time": 1795933604.322716, "stage": "extraction", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.007374997949227691}
+{"time": 1795933604.3228328, "stage": "retrieval", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "voltage", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.086}
+{"time": 1795933604.322857, "stage": "extraction", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.008542003342881799}
+{"time": 1795933604.322968, "stage": "retrieval", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "max_power", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.081}
+{"time": 1795933604.322987, "stage": "extraction", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.006083020707592368}
+{"time": 1795933604.323105, "stage": "retrieval", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "temperature", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.093}
+{"time": 1795933604.3231301, "stage": "extraction", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.00808399636298418}
+{"time": 1795933604.3232052, "stage": "retrieval", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "protection", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.049}
+{"time": 1795933604.323222, "stage": "extraction", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.004875008016824722}
+{"time": 1795933604.323308, "stage": "retrieval", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "interfaces", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.066}
+{"time": 1795933604.3233259, "stage": "extraction", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.007374997949227691}
+{"time": 1795933604.323408, "stage": "retrieval", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "safety_notes", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.057}
+{"time": 1795933604.323421, "stage": "extraction", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.0038339931052178144}
+{"time": 1795933604.32411, "stage": "audit_complete", "trace_id": "f6de4f015d3e42ca9f81ccf8a3d06b5a", "anomalies": 0, "metrics": {"total_ms": 1.9056250166613609, "index_ms": 0.5491249903570861, "retrieval_ms": 0.5161260487511754, "extraction_ms": 0.046168017433956265}}
+{"time": 1795933604.325823, "stage": "retrieval", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "product_model", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.075}
+{"time": 1795933604.325846, "stage": "extraction", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "product_model", "status": "supported", "engine": "rules", "duration_ms": 0.006165995728224516}
+{"time": 1795933604.325957, "stage": "retrieval", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "voltage", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.084}
+{"time": 1795933604.325977, "stage": "extraction", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "voltage", "status": "supported", "engine": "rules", "duration_ms": 0.007374997949227691}
+{"time": 1795933604.326082, "stage": "retrieval", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "max_power", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.08}
+{"time": 1795933604.3260999, "stage": "extraction", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "max_power", "status": "supported", "engine": "rules", "duration_ms": 0.006332993507385254}
+{"time": 1795933604.326218, "stage": "retrieval", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "temperature", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.095}
+{"time": 1795933604.326237, "stage": "extraction", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "temperature", "status": "supported", "engine": "rules", "duration_ms": 0.006749993190169334}
+{"time": 1795933604.326304, "stage": "retrieval", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "protection", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.044}
+{"time": 1795933604.326317, "stage": "extraction", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "protection", "status": "supported", "engine": "rules", "duration_ms": 0.004083005478605628}
+{"time": 1795933604.326394, "stage": "retrieval", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "interfaces", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.059}
+{"time": 1795933604.3264132, "stage": "extraction", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "interfaces", "status": "supported", "engine": "rules", "duration_ms": 0.006458983989432454}
+{"time": 1795933604.3265011, "stage": "retrieval", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "safety_notes", "mode": "offline", "candidate_count": 8, "hit_count": 1, "duration_ms": 0.062}
+{"time": 1795933604.326517, "stage": "extraction", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "field": "safety_notes", "status": "supported", "engine": "rules", "duration_ms": 0.0041669991333037615}
+{"time": 1795933604.3272052, "stage": "audit_complete", "trace_id": "362e2bd1aaa7423aa73c36c90262ef47", "anomalies": 0, "metrics": {"total_ms": 1.8919579742942005, "index_ms": 0.7166250143200159, "retrieval_ms": 0.4982490208931267, "extraction_ms": 0.04133296897634864}}
+{"time": 1795933604.335655, "stage": "comparison", "product": "HX-100", "old": "1.0", "new": "2.0", "report_id": "04022f1831514f53aa07111ab93e7687"}
+{"time": 1795933604.340111, "stage": "comparison", "product": "HX-100", "old": "2.0", "new": "3.0", "report_id": "f217a85ad31547ddaabb0e25659fcf17"}
+{"time": 1795933604.344048, "stage": "comparison", "product": "HX-100", "old": "1.0", "new": "5.0", "report_id": "9673edcc4f124b93b9cd708a9846031d"}
+{"time": 1795933604.3482208, "stage": "comparison", "product": "HX-100", "old": "1.0", "new": "7.0", "report_id": "be8ee175727c442ebd51e6575581a52c"}
+{"time": 1795933604.353523, "stage": "comparison", "product": "HX-100", "old": "1.0", "new": "8.0", "report_id": "e55299947da54bb28768a852b3a36f02"}
+{"time": 1795933604.354123, "stage": "batch_complete", "job_id": "97d3086da6e842c5a8b5e28c41dd7a4c", "status": "completed"}
+INFO:     127.0.0.1:50169 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50169 - "GET /openapi.json HTTP/1.1" 200 OK

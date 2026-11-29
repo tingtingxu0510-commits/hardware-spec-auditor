@@ -1,0 +1,32 @@
+{
+  "summary": {
+    "documents": 10,
+    "extracted_fields": 57,
+    "schema_slots": 63,
+    "review_fields": 6,
+    "changes": 6,
+    "conflict_alerts": 4,
+    "anomaly_count": 7,
+    "root_causes": {
+      "原始文档缺陷": 4,
+      "证据不足": 3
+    },
+    "disclaimer": "自动归因存在误报和漏报。本系统仅为预审辅助工具，不能替代工程师人工终审。",
+    "document_parse_mean_ms": 2.334216795861721,
+    "version_mean_ms": 3.8788981134227165,
+    "version_p95_ms": 10.187959007453173,
+    "retrieval_total_ms": 9.296249074395746,
+    "extraction_total_ms": 3.902294090948999,
+    "faiss_bytes": 78229,
+    "elapsed_seconds": 0.11759987499681301
+  },
+  "evaluation": {
+    "tp": 6,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "false_positives": [],
+    "false_negatives": []
+  }
+}

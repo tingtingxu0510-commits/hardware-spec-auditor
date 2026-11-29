@@ -1,0 +1,79 @@
+[
+  {
+    "run_id": "4dcbd9d3ab1b43dd8addf2fd8f979098",
+    "field": "voltage",
+    "root_cause": "retrieval",
+    "root_cause_label": "检索链路缺陷",
+    "code": "recall_miss",
+    "message": "独立扫描发现可解析原文未进入最终证据；无法仅凭此区分排序和阈值错误",
+    "evidence": [
+      {
+        "id": "ed863368951148dcb2147522132c623b:1:3",
+        "doc_id": "ed863368951148dcb2147522132c623b",
+        "page": 1,
+        "line": 3,
+        "raw": "供电电压: 24 V",
+        "text": "供电电压: 24 V",
+        "product": "HX-100",
+        "version": "1.0"
+      }
+    ],
+    "attribution": "candidate",
+    "status": "待人工复核",
+    "retrieved_ids": []
+  },
+  {
+    "run_id": "7df9ab16c58d4c3f9777c8055028301a",
+    "field": "max_power",
+    "root_cause": "retrieval",
+    "root_cause_label": "检索链路缺陷",
+    "code": "rank_or_threshold_loss",
+    "message": "独立扫描发现可解析原文未进入最终证据；无法仅凭此区分排序和阈值错误",
+    "evidence": [
+      {
+        "id": "ed863368951148dcb2147522132c623b:1:4",
+        "doc_id": "ed863368951148dcb2147522132c623b",
+        "page": 1,
+        "line": 4,
+        "raw": "最大功耗: 12 W",
+        "text": "最大功耗: 12 W",
+        "product": "HX-100",
+        "version": "1.0"
+      }
+    ],
+    "attribution": "candidate",
+    "status": "待人工复核",
+    "retrieved_ids": []
+  },
+  {
+    "run_id": "faf36f2bb0b043f5b7f8623c750ad45a",
+    "field": "max_power",
+    "root_cause": "hallucination",
+    "root_cause_label": "抽取幻觉",
+    "code": "unsupported_proposal",
+    "message": "抽取候选值未被其引用的召回证据支持，已拒绝写入参数",
+    "evidence": [
+      {
+        "id": "ed863368951148dcb2147522132c623b:1:4",
+        "doc_id": "ed863368951148dcb2147522132c623b",
+        "page": 1,
+        "line": 4,
+        "raw": "最大功耗: 12 W",
+        "text": "最大功耗: 12 W",
+        "product": "HX-100",
+        "version": "1.0",
+        "score": 0.79495,
+        "rrf_score": 0.03278688524590164
+      }
+    ],
+    "attribution": "candidate",
+    "status": "待人工复核",
+    "proposal": {
+      "value": 99,
+      "unit": "W",
+      "evidence_ids": [
+        "ed863368951148dcb2147522132c623b:1:4"
+      ]
+    }
+  }
+]

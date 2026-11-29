@@ -1,0 +1,214 @@
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 12 files:   8%|▊         | 1/12 [00:00<00:08,  1.33it/s]Fetching 12 files:  17%|█▋        | 2/12 [00:00<00:04,  2.27it/s]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 12 files:  25%|██▌       | 3/12 [00:01<00:04,  2.09it/s]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 12 files:  33%|███▎      | 4/12 [00:02<00:04,  1.71it/s]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 12 files:  42%|████▏     | 5/12 [01:20<03:19, 28.56s/it]Fetching 12 files:  50%|█████     | 6/12 [01:21<01:55, 19.18s/it]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 12 files:  58%|█████▊    | 7/12 [01:21<01:04, 13.00s/it]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 12 files:  67%|██████▋   | 8/12 [01:22<00:36,  9.10s/it]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 12 files:  75%|███████▌  | 9/12 [01:23<00:19,  6.47s/it]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 12 files:  83%|████████▎ | 10/12 [01:23<00:09,  4.72s/it]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 12 files:  92%|█████████▏| 11/12 [01:25<00:03,  3.70s/it]Fetching 12 files: 100%|██████████| 12/12 [01:26<00:00,  3.06s/it]Fetching 12 files: 100%|██████████| 12/12 [01:26<00:00,  7.24s/it]
+sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 /Users/xutingting/Downloads/项目一/runtime/models/hub/models--sentence-transformers--paraphrase-multilingual-MiniLM-L12-v2/snapshots/e8f8c211226b894fcb81acc59f3b34ba3efd5f42
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 7 files:  14%|█▍        | 1/7 [00:00<00:04,  1.30it/s]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 7 files:  29%|██▊       | 2/7 [03:02<08:56, 107.22s/it]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 7 files:  43%|████▎     | 3/7 [03:05<03:57, 59.42s/it] Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 7 files:  57%|█████▋    | 4/7 [03:05<01:48, 36.27s/it]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 7 files:  71%|███████▏  | 5/7 [03:06<00:46, 23.49s/it]Exception ignored in: <function BaseFileLock.__del__ at 0x1067d4d60>
+Traceback (most recent call last):
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 317, in __del__
+    self.release(force=True)
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 280, in release
+    if self.is_locked:
+       ^^^^^^^^^^^^^^
+  File "/Users/xutingting/anaconda3/lib/python3.12/site-packages/filelock/_api.py", line 190, in is_locked
+    return self._context.lock_file_fd is not None
+           ^^^^^^^^^^^^^
+AttributeError: 'UnixFileLock' object has no attribute '_context'
+Fetching 7 files:  86%|████████▌ | 6/7 [03:07<00:15, 15.84s/it]Fetching 7 files: 100%|██████████| 7/7 [03:13<00:00, 12.44s/it]Fetching 7 files: 100%|██████████| 7/7 [03:13<00:00, 27.58s/it]
+cross-encoder/mmarco-mMiniLMv2-L12-H384-v1 /Users/xutingting/Downloads/项目一/runtime/models/hub/models--cross-encoder--mmarco-mMiniLMv2-L12-H384-v1/snapshots/1427fd652930e4ba29e8149678df786c240d8825

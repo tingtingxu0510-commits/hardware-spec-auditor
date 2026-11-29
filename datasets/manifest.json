@@ -1,0 +1,62 @@
+[
+  {
+    "product": "HX-100",
+    "version": "1.0",
+    "doc_type": "spec",
+    "file": "specs/HX-100_1.0_spec.txt"
+  },
+  {
+    "product": "HX-100",
+    "version": "2.0",
+    "doc_type": "spec",
+    "file": "specs/HX-100_2.0_spec.txt"
+  },
+  {
+    "product": "HX-100",
+    "version": "2.0",
+    "doc_type": "revision",
+    "file": "specs/HX-100_2.0_revision.txt"
+  },
+  {
+    "product": "HX-100",
+    "version": "3.0",
+    "doc_type": "spec",
+    "file": "specs/HX-100_3.0_spec.txt"
+  },
+  {
+    "product": "HX-100",
+    "version": "4.0",
+    "doc_type": "spec",
+    "file": "specs/HX-100_4.0_spec.txt"
+  },
+  {
+    "product": "HX-100",
+    "version": "5.0",
+    "doc_type": "spec",
+    "file": "specs/HX-100_5.0_spec.txt"
+  },
+  {
+    "product": "HX-100",
+    "version": "6.0",
+    "doc_type": "spec",
+    "file": "specs/HX-100_6.0_spec.txt"
+  },
+  {
+    "product": "HX-100",
+    "version": "7.0",
+    "doc_type": "spec",
+    "file": "specs/HX-100_7.0_spec.txt"
+  },
+  {
+    "product": "HX-100",
+    "version": "8.0",
+    "doc_type": "spec",
+    "file": "specs/HX-100_8.0_spec.txt"
+  },
+  {
+    "product": "HX-200",
+    "version": "1.0",
+    "doc_type": "spec",
+    "file": "specs/HX-200_1.0_spec.txt"
+  }
+]
