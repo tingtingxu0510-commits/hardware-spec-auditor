@@ -1,0 +1,38 @@
+storage: runtime
+retrieval:
+  mode: offline # 离线哈希向量仅供集成验证；语义模式改为 neural
+  embedding_model: sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+  embedding_revision: e8f8c211226b894fcb81acc59f3b34ba3efd5f42
+  cross_encoder_revision: 1427fd652930e4ba29e8149678df786c240d8825
+  cross_encoder_model: cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
+  local_files_only: true
+  dimension: 256
+  top_k: 6
+  candidate_k: 16
+  rerank: true
+  confidence_threshold: 0.45 # 相关性启发式分数，绝非校准概率
+  rrf_k: 60
+  timeout_seconds: 45
+  retries: 1
+extraction:
+  mode: rules # rules 或 openai_compatible；模型失败返回复核，不伪造输出
+  endpoint: http://127.0.0.1:11434/v1/chat/completions
+  model: qwen2.5:7b
+  api_key_env: SPEC_MODEL_API_KEY
+  temperature: 0
+  max_tokens: 512
+  timeout_seconds: 30
+  retries: 1
+batch:
+  max_documents: 100
+  max_pages: 500
+  max_chunks_per_document: 5000
+  max_upload_bytes: 10485760
+schema:
+  product_model: {label: 产品型号, kind: text, aliases: [产品型号, 型号]}
+  voltage: {label: 供电电压, kind: number, unit: V, aliases: [供电电压, 输入电压], units: {V: 1, mV: 0.001}, min: 1, max: 60}
+  max_power: {label: 最大功耗, kind: number, unit: W, aliases: [最大功耗, 峰值功耗], units: {W: 1, mW: 0.001, kW: 1000}, min: 0.01, max: 200}
+  temperature: {label: 工作温度区间, kind: range, unit: '°C', aliases: [工作温度区间, 工作温度], units: ['°C', ℃, C], min: -40, max: 85}
+  protection: {label: 防护等级, kind: ip, aliases: [防护等级]}
+  interfaces: {label: 通信接口, kind: list, aliases: [通信接口, 接口]}
+  safety_notes: {label: 安全风险备注, kind: text, aliases: [安全风险备注]}
